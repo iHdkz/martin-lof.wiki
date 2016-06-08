@@ -1,4 +1,4 @@
-# On the meaning of the logical constants and the justification of the logical laws
+# 論理定数の意味と論理規則の正当化について（On the meaning of the logical constants and the justification of the logical laws）
 ## まえがき
 * [まえがき原文](https://www.cs.cmu.edu/~crary/819-f09/Martin-Lof83.pdf)
 
